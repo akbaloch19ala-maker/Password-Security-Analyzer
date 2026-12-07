@@ -1,0 +1,9 @@
+{
+    "app_name": "Password Security Analyzer",
+    "version": "1.0.0",
+    "acceptable_length": 8,
+    "good_length": 12,
+    "mask_passwords_by_default": true,
+    "confirm_before_clear": true,
+    "dark_mode": false
+}

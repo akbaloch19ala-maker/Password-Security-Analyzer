@@ -1,0 +1,7 @@
+# Password Security Analyzer dependencies:
+# Core logic uses Python 3 standard library modules (tkinter, ttk, hashlib, json, re, os, sys).
+# Pillow is used for rounded card shadows, circular progress rings, and UI icons/illustrations.
+Pillow>=10.0.0
+
+# Optional development dependency for building a standalone Windows .exe:
+# pyinstaller>=6.0
